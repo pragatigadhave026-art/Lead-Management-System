@@ -1,0 +1,35 @@
+# Dependencies
+frontend/node_modules/
+backend/vendor/
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+
+# Environment files
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Logs and cache
+backend/writable/logs/*
+!backend/writable/logs/index.html
+backend/writable/cache/*
+!backend/writable/cache/index.html
+backend/writable/session/*
+!backend/writable/session/index.html
+backend/writable/uploads/*
+!backend/writable/uploads/index.html
+backend/writable/debugbar/*
+!backend/writable/debugbar/index.html
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.rar
+*.7z

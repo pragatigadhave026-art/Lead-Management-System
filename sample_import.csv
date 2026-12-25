@@ -1,0 +1,7 @@
+name,country_code,phone,status
+Ananya Deshmukh,+91,9811223344,New
+Vikram Joshi,+91,9822334455,Interested
+Sarah Connor,+1,4155550199,Contacted
+Duplicate Entry,+91,9876543210,New
+Missing Phone,+91,,New
+Invalid Status,+91,9000111222,UnknownStatus
